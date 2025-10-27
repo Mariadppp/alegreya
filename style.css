@@ -11,6 +11,9 @@ body {
     /*display: flex;
     gap: 14px;
     flex-direction: row;*/
+    /*overflow-x: hidden;*/
+    max-width: 1920px;
+    overflow-x: hidden;
     background-color: #10004A;
 }
 .mainpage
@@ -303,7 +306,7 @@ body {
 {
     position: absolute;
     top: 2180px;
-    width: 1905px;
+    width: 1900px;
     height: 1080px;
     background-color: #271B30;
 }
@@ -773,6 +776,13 @@ body {
     background-size: auto;
     left: 1550px;
     top: 110px;
+}
+.tringle
+{
+    position: absolute;
+    background-size: auto;
+    left: 1204px;
+    top: 510px;
 }
 /*.box_tracing_shadow
 {
